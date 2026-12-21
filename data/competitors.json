@@ -425,6 +425,57 @@
       "active": true,
       "added": "2026-10-01",
       "pending_review": false
+    },
+    {
+      "id": "blowfish-technology",
+      "name": "Blowfish Technology",
+      "market": "UK",
+      "url": "https://blowfish.technology/managed-services",
+      "service_lines": [
+        "managed_support"
+      ],
+      "segments": [
+        "micro",
+        "mid"
+      ],
+      "why_comparable": "North West England (Liverpool) managed IT, cyber security and remote-monitoring provider serving SMEs since 2012; quote-only, with no AI offering found.",
+      "active": false,
+      "added": "2026-12-21",
+      "pending_review": true
+    },
+    {
+      "id": "ananke-digital",
+      "name": "Ananke Digital",
+      "market": "KE",
+      "url": "https://anankedigital.co.ke/",
+      "service_lines": [
+        "ai_implementation",
+        "managed_support"
+      ],
+      "segments": [
+        "micro"
+      ],
+      "why_comparable": "Nairobi studio selling chatbots, workflow automation and CRM/ERP work with a priced monthly AI Workflow Concierge, though its prices come only via Business Radar, which Ananke owns.",
+      "active": false,
+      "added": "2026-12-21",
+      "pending_review": true
+    },
+    {
+      "id": "exponential-automations",
+      "name": "Exponential Automations",
+      "market": "KE",
+      "url": "https://www.goodfirms.co/company/exponential-automations",
+      "service_lines": [
+        "ai_implementation",
+        "managed_support"
+      ],
+      "segments": [
+        "micro"
+      ],
+      "why_comparable": "Nairobi AI automation agency (founded 2023) building website/WhatsApp chatbots, AI receptionists and CRM integrations for small businesses and professional-service firms.",
+      "active": false,
+      "added": "2026-12-21",
+      "pending_review": true
     }
   ]
 }
