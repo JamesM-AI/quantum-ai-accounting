@@ -543,6 +543,57 @@
       "active": false,
       "added": "2026-12-26",
       "pending_review": true
+    },
+    {
+      "id": "cloudswitched",
+      "name": "Cloudswitched",
+      "market": "UK",
+      "url": "https://www.cloudswitched.com/services/it-support",
+      "service_lines": [
+        "managed_support"
+      ],
+      "segments": [
+        "micro",
+        "mid"
+      ],
+      "why_comparable": "London managed IT support provider for small and growing UK businesses with published per-user monthly prices.",
+      "active": false,
+      "added": "2027-01-02",
+      "pending_review": true
+    },
+    {
+      "id": "ai-agency-plus",
+      "name": "AI Agency Plus",
+      "market": "UK",
+      "url": "https://aiagencyplus.com/",
+      "service_lines": [
+        "ai_implementation",
+        "managed_support"
+      ],
+      "segments": [
+        "micro"
+      ],
+      "why_comparable": "UK AI automation agency for SMEs that publishes build and monthly support prices.",
+      "active": false,
+      "added": "2027-01-02",
+      "pending_review": true
+    },
+    {
+      "id": "thabiti-technologies",
+      "name": "Thabiti Technologies",
+      "market": "KE",
+      "url": "https://thabititechnologies.com/services/bank-integrations",
+      "service_lines": [
+        "ai_implementation",
+        "managed_support"
+      ],
+      "segments": [
+        "micro"
+      ],
+      "why_comparable": "Kenyan firm building AI agents and automation with M-Pesa, bank and CRM integrations for retail, SACCOs and schools.",
+      "active": false,
+      "added": "2027-01-02",
+      "pending_review": true
     }
   ]
 }
